@@ -1,0 +1,127 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 20px 24px 32px;
+  font-family: 'Segoe UI Variable', 'Segoe UI', system-ui, sans-serif;
+  background: #f3f3f3;
+  color: #1b1b1b;
+}
+
+@media (prefers-color-scheme: dark) {
+  body { background: #202020; color: #f2f2f2; }
+  input[type="text"], select { background: #2b2b2b; color: #fff; border-color: #444; }
+  section { background: #262626; border-color: #3a3a3a; }
+  .hint { color: #aaa; }
+  .mono { background: #333; }
+}
+
+h1 {
+  font-size: 18px;
+  margin: 0 0 16px;
+}
+
+section {
+  background: #fff;
+  border: 1px solid #e2e2e2;
+  border-radius: 8px;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+}
+
+h2 {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #1DB954;
+  margin: 0 0 10px;
+}
+
+.hint {
+  font-size: 12px;
+  color: #666;
+  line-height: 1.5;
+  margin: 0 0 10px;
+}
+
+.mono {
+  font-family: 'Cascadia Code', Consolas, monospace;
+  background: #eee;
+  padding: 1px 4px;
+  border-radius: 4px;
+  font-size: 11px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+.field:last-child { margin-bottom: 0; }
+
+input[type="text"] {
+  padding: 7px 9px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 13px;
+}
+
+input[type="range"] { width: 100%; }
+input[type="color"] { width: 60px; height: 30px; border: none; background: none; padding: 0; }
+
+select {
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 13px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+.row:last-child { margin-bottom: 0; }
+
+.spacer { flex: 1; }
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.btn {
+  border: 1px solid #ccc;
+  background: #fff;
+  padding: 7px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+}
+.btn.primary {
+  background: #1DB954;
+  border-color: #1DB954;
+  color: #fff;
+  font-weight: 600;
+}
+.btn:hover { filter: brightness(1.05); }
+
+.status {
+  font-size: 12px;
+  color: #888;
+}
+.status.connected { color: #1DB954; font-weight: 600; }
+.status.error { color: #e74c3c; }
+
+.saved-hint {
+  text-align: center;
+  font-size: 12px;
+  color: #888;
+  height: 16px;
+  transition: opacity 0.3s ease;
+}

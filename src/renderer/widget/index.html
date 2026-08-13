@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://i.scdn.co data:; style-src 'self' 'unsafe-inline';" />
+<title>SpotifyMiniBar</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app" class="widget">
+    <div class="progress-track"><div id="progressFill" class="progress-fill"></div></div>
+
+    <div class="content drag">
+      <div id="albumArtWrap" class="album-art-wrap">
+        <img id="albumArt" class="album-art" alt="" />
+        <svg id="noteIcon" class="note-icon" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>
+        </svg>
+      </div>
+
+      <div class="track-info">
+        <div id="trackName" class="track-name">Nada tocando</div>
+        <div id="artistName" class="artist-name">Conecte o Spotify nas configurações</div>
+      </div>
+
+      <div class="controls no-drag">
+        <button id="btnPrev" class="ctrl-btn" title="Anterior" aria-label="Faixa anterior">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 6h2v12H6zm3.5 6 8.5 6V6z"/></svg>
+        </button>
+        <button id="btnPlayPause" class="ctrl-btn play-btn" title="Play/Pause" aria-label="Tocar ou pausar">
+          <svg id="iconPlay" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+          <svg id="iconPause" viewBox="0 0 24 24" fill="currentColor" style="display:none"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+        </button>
+        <button id="btnNext" class="ctrl-btn" title="Próxima" aria-label="Próxima faixa">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 6h2v12h-2zM6 6v12l8.5-6z"/></svg>
+        </button>
+      </div>
+
+      <button id="btnSettings" class="settings-btn no-drag" title="Configurações" aria-label="Abrir configurações">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.14 12.94a7.14 7.14 0 0 0 .06-.94 7.14 7.14 0 0 0-.06-.94l2.03-1.58a.5.5 0 0 0 .12-.64l-1.92-3.32a.5.5 0 0 0-.6-.22l-2.39.96a7.3 7.3 0 0 0-1.63-.94l-.36-2.54a.5.5 0 0 0-.5-.42h-3.84a.5.5 0 0 0-.5.42l-.36 2.54c-.59.24-1.14.56-1.63.94l-2.39-.96a.5.5 0 0 0-.6.22L2.7 8.84a.5.5 0 0 0 .12.64l2.03 1.58c-.04.31-.06.62-.06.94s.02.63.06.94L2.82 14.5a.5.5 0 0 0-.12.64l1.92 3.32c.14.24.42.32.6.22l2.39-.96c.49.38 1.04.7 1.63.94l.36 2.54a.5.5 0 0 0 .5.42h3.84a.5.5 0 0 0 .5-.42l.36-2.54c.59-.24 1.14-.56 1.63-.94l2.39.96c.24.1.48 0 .6-.22l1.92-3.32a.5.5 0 0 0-.12-.64zM12 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

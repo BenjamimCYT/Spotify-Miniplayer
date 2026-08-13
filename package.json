@@ -1,0 +1,36 @@
+{
+  "name": "spotify-minibar",
+  "version": "1.0.0",
+  "description": "Mini player do Spotify que fica ancorado na barra de tarefas do Windows 11",
+  "main": "src/main/main.js",
+  "author": "Benjamim",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.benjamim.spotifyminibar",
+    "productName": "SpotifyMiniBar",
+    "files": [
+      "src/**/*",
+      "assets/**/*"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "assets/icon.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  },
+  "allowScripts": {
+    "electron@31.7.7": true
+  }
+}
